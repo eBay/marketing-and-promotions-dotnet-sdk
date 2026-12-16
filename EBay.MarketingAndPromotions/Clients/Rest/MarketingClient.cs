@@ -56,7 +56,7 @@ public sealed class MarketingClient
             accessToken,
             () => _kiota.Ad_campaign[campaignId].Bulk_create_ads_by_inventory_reference.PostAsync(body, cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -86,7 +86,7 @@ public sealed class MarketingClient
             accessToken,
             () => _kiota.Ad_campaign[campaignId].Bulk_create_ads_by_listing_id.PostAsync(body, cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -107,7 +107,7 @@ public sealed class MarketingClient
             accessToken,
             () => _kiota.Ad_campaign[campaignId].Bulk_delete_ads_by_inventory_reference.PostAsync(body, cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -129,7 +129,7 @@ public sealed class MarketingClient
             accessToken,
             () => _kiota.Ad_campaign[campaignId].Bulk_delete_ads_by_listing_id.PostAsync(body, cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -150,7 +150,7 @@ public sealed class MarketingClient
             accessToken,
             () => _kiota.Ad_campaign[campaignId].Bulk_update_ads_bid_by_inventory_reference.PostAsync(body, cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -171,7 +171,7 @@ public sealed class MarketingClient
             accessToken,
             () => _kiota.Ad_campaign[campaignId].Bulk_update_ads_bid_by_listing_id.PostAsync(body, cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -190,7 +190,7 @@ public sealed class MarketingClient
             accessToken,
             () => _kiota.Ad_campaign[campaignId].Bulk_update_ads_status.PostAsync(body, cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -209,7 +209,7 @@ public sealed class MarketingClient
             accessToken,
             () => _kiota.Ad_campaign[campaignId].Bulk_update_ads_status_by_listing_id.PostAsync(body, cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -259,7 +259,7 @@ public sealed class MarketingClient
             {
                 cfg.QueryParameters.Fieldgroups = fieldgroups;
             }
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -289,7 +289,7 @@ public sealed class MarketingClient
             accessToken,
             () => _kiota.Ad_campaign[campaignId].Ad.PostAsync(body, cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -314,7 +314,7 @@ public sealed class MarketingClient
             accessToken,
             () => _kiota.Ad_campaign[campaignId].Create_ads_by_inventory_reference.PostAsync(body, cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -339,7 +339,7 @@ public sealed class MarketingClient
             {
                 cfg.QueryParameters.Fieldgroups = fieldgroups;
             }
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -360,7 +360,7 @@ public sealed class MarketingClient
             accessToken,
             () => _kiota.Ad_campaign[campaignId].Ad[adId].DeleteAsync(cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -382,7 +382,7 @@ public sealed class MarketingClient
             accessToken,
             () => _kiota.Ad_campaign[campaignId].Delete_ads_by_inventory_reference.PostAsync(body, cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -406,7 +406,7 @@ public sealed class MarketingClient
         {
             cfg.QueryParameters.InventoryReferenceId = inventoryReferenceId;
             cfg.QueryParameters.InventoryReferenceType = inventoryReferenceType;
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -427,7 +427,7 @@ public sealed class MarketingClient
             accessToken,
             () => _kiota.Ad_campaign[campaignId].Ad[adId].Update_bid.PostAsync(body, cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -461,7 +461,7 @@ public sealed class MarketingClient
             {
                 cfg.QueryParameters.Offset = offset;
             }
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -480,7 +480,7 @@ public sealed class MarketingClient
             accessToken,
             () => _kiota.Ad_campaign[campaignId].Ad_group.PostAsync(body, cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -499,7 +499,7 @@ public sealed class MarketingClient
             accessToken,
             () => _kiota.Ad_campaign[campaignId].Ad_group[adGroupId].GetAsync(cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -519,7 +519,7 @@ public sealed class MarketingClient
             accessToken,
             () => _kiota.Ad_campaign[campaignId].Ad_group[adGroupId].PutAsync(body, cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -537,7 +537,7 @@ public sealed class MarketingClient
             accessToken,
             () => _kiota.Ad_campaign[campaignId].Ad_group[adGroupId].Suggest_bids.PostAsync(body, cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -555,7 +555,7 @@ public sealed class MarketingClient
             accessToken,
             () => _kiota.Ad_campaign[campaignId].Ad_group[adGroupId].Suggest_keywords.PostAsync(body, cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -577,7 +577,7 @@ public sealed class MarketingClient
             accessToken,
             () => _kiota.Ad_campaign[campaignId].Clone.PostAsync(body, cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -643,7 +643,7 @@ public sealed class MarketingClient
             {
                 cfg.QueryParameters.MarketplaceId = marketplaceId;
             }
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -671,7 +671,7 @@ public sealed class MarketingClient
             accessToken,
             () => _kiota.Ad_campaign.PostAsync(body, cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -689,7 +689,7 @@ public sealed class MarketingClient
             accessToken,
             () => _kiota.Ad_campaign[campaignId].GetAsync(cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -707,7 +707,7 @@ public sealed class MarketingClient
             accessToken,
             () => _kiota.Ad_campaign[campaignId].DeleteAsync(cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -724,7 +724,7 @@ public sealed class MarketingClient
             accessToken,
             () => _kiota.Ad_campaign[campaignId].End.PostAsync(cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -757,7 +757,7 @@ public sealed class MarketingClient
             {
                 cfg.QueryParameters.ListingId = listingId;
             }
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -775,7 +775,7 @@ public sealed class MarketingClient
             () => _kiota.Ad_campaign.Get_campaign_by_name.GetAsync(cfg =>
         {
             cfg.QueryParameters.CampaignName = campaignName;
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -794,7 +794,7 @@ public sealed class MarketingClient
             accessToken,
             () => _kiota.Ad_campaign[campaignId].Pause.PostAsync(cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -811,7 +811,7 @@ public sealed class MarketingClient
             accessToken,
             () => _kiota.Ad_campaign[campaignId].Resume.PostAsync(cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -829,7 +829,7 @@ public sealed class MarketingClient
             () => _kiota.Ad_campaign.Suggest_budget.GetAsync(cfg =>
         {
             cfg.Headers.TryAdd("X-EBAY-C-MARKETPLACE-ID", xEBAYCMARKETPLACEID);
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -860,7 +860,7 @@ public sealed class MarketingClient
             {
                 cfg.QueryParameters.Offset = offset;
             }
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -877,7 +877,7 @@ public sealed class MarketingClient
             accessToken,
             () => _kiota.Ad_campaign.Suggest_max_cpc.PostAsync(body, cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -896,7 +896,7 @@ public sealed class MarketingClient
             accessToken,
             () => _kiota.Ad_campaign[campaignId].Update_ad_rate_strategy.PostAsync(body, cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -920,7 +920,7 @@ public sealed class MarketingClient
             accessToken,
             () => _kiota.Ad_campaign[campaignId].Update_bidding_strategy.PostAsync(body, cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -940,7 +940,7 @@ public sealed class MarketingClient
             accessToken,
             () => _kiota.Ad_campaign[campaignId].Update_campaign_budget.PostAsync(body, cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -961,7 +961,7 @@ public sealed class MarketingClient
             accessToken,
             () => _kiota.Ad_campaign[campaignId].Update_campaign_identification.PostAsync(body, cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -985,7 +985,7 @@ public sealed class MarketingClient
             accessToken,
             () => _kiota.Ad_campaign[campaignId].Bulk_create_keyword.PostAsync(body, cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -1004,7 +1004,7 @@ public sealed class MarketingClient
             accessToken,
             () => _kiota.Ad_campaign[campaignId].Bulk_update_keyword.PostAsync(body, cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -1042,7 +1042,7 @@ public sealed class MarketingClient
             {
                 cfg.QueryParameters.Offset = offset;
             }
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -1061,7 +1061,7 @@ public sealed class MarketingClient
             accessToken,
             () => _kiota.Ad_campaign[campaignId].Keyword.PostAsync(body, cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -1080,7 +1080,7 @@ public sealed class MarketingClient
             accessToken,
             () => _kiota.Ad_campaign[campaignId].Keyword[keywordId].GetAsync(cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -1100,7 +1100,7 @@ public sealed class MarketingClient
             accessToken,
             () => _kiota.Ad_campaign[campaignId].Keyword[keywordId].PutAsync(body, cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -1118,7 +1118,7 @@ public sealed class MarketingClient
             accessToken,
             () => _kiota.Bulk_create_negative_keyword.PostAsync(body, cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -1135,7 +1135,7 @@ public sealed class MarketingClient
             accessToken,
             () => _kiota.Bulk_update_negative_keyword.PostAsync(body, cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -1174,7 +1174,7 @@ public sealed class MarketingClient
             {
                 cfg.QueryParameters.Offset = offset;
             }
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -1192,7 +1192,7 @@ public sealed class MarketingClient
             accessToken,
             () => _kiota.Negative_keyword.PostAsync(body, cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -1209,7 +1209,7 @@ public sealed class MarketingClient
             accessToken,
             () => _kiota.Negative_keyword[negativeKeywordId].GetAsync(cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -1227,7 +1227,7 @@ public sealed class MarketingClient
             accessToken,
             () => _kiota.Negative_keyword[negativeKeywordId].PutAsync(body, cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -1246,7 +1246,7 @@ public sealed class MarketingClient
             accessToken,
             () => _kiota.Ad_report[reportId].GetAsync(cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -1272,7 +1272,7 @@ public sealed class MarketingClient
             {
                 cfg.QueryParameters.Channel = channel;
             }
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -1300,7 +1300,7 @@ public sealed class MarketingClient
             {
                 cfg.QueryParameters.Channel = channel;
             }
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -1332,7 +1332,7 @@ public sealed class MarketingClient
             {
                 cfg.QueryParameters.ReportTaskStatuses = reportTaskStatuses;
             }
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -1357,7 +1357,7 @@ public sealed class MarketingClient
             accessToken,
             () => _kiota.Ad_report_task.PostAsync(body, cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -1376,7 +1376,7 @@ public sealed class MarketingClient
             accessToken,
             () => _kiota.Ad_report_task[reportTaskId].GetAsync(cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -1394,7 +1394,7 @@ public sealed class MarketingClient
             accessToken,
             () => _kiota.Ad_report_task[reportTaskId].DeleteAsync(cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -1420,7 +1420,7 @@ public sealed class MarketingClient
             accessToken,
             () => _kiota.Item_price_markdown.PostAsync(body, cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -1438,7 +1438,7 @@ public sealed class MarketingClient
             accessToken,
             () => _kiota.Item_price_markdown[promotionId].GetAsync(cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -1461,7 +1461,7 @@ public sealed class MarketingClient
             accessToken,
             () => _kiota.Item_price_markdown[promotionId].PutAsync(body, cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -1479,7 +1479,7 @@ public sealed class MarketingClient
             accessToken,
             () => _kiota.Item_price_markdown[promotionId].DeleteAsync(cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -1507,7 +1507,7 @@ public sealed class MarketingClient
             accessToken,
             () => _kiota.Item_promotion.PostAsync(body, cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -1524,7 +1524,7 @@ public sealed class MarketingClient
             accessToken,
             () => _kiota.Item_promotion[promotionId].GetAsync(cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -1549,7 +1549,7 @@ public sealed class MarketingClient
             accessToken,
             () => _kiota.Item_promotion[promotionId].PutAsync(body, cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -1567,7 +1567,7 @@ public sealed class MarketingClient
             accessToken,
             () => _kiota.Item_promotion[promotionId].DeleteAsync(cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -1612,7 +1612,7 @@ public sealed class MarketingClient
             {
                 cfg.QueryParameters.Status = status;
             }
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -1663,7 +1663,7 @@ public sealed class MarketingClient
             {
                 cfg.QueryParameters.Sort = sort;
             }
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -1682,7 +1682,7 @@ public sealed class MarketingClient
             accessToken,
             () => _kiota.Promotion[promotionId].Pause.PostAsync(cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -1700,7 +1700,7 @@ public sealed class MarketingClient
             accessToken,
             () => _kiota.Promotion[promotionId].Resume.PostAsync(cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -1744,7 +1744,7 @@ public sealed class MarketingClient
             {
                 cfg.QueryParameters.Q = q;
             }
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -1763,7 +1763,7 @@ public sealed class MarketingClient
             () => _kiota.Promotion_summary_report.GetAsync(cfg =>
         {
             cfg.QueryParameters.MarketplaceId = marketplaceId;
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -1799,7 +1799,7 @@ public sealed class MarketingClient
             {
                 cfg.QueryParameters.Sort = sort;
             }
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -1820,7 +1820,7 @@ public sealed class MarketingClient
             () => _kiota.Email_campaign.PostAsync(body, cfg =>
         {
             cfg.Headers.TryAdd("X-EBAY-C-MARKETPLACE-ID", xEBAYCMARKETPLACEID);
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -1837,7 +1837,7 @@ public sealed class MarketingClient
             accessToken,
             () => _kiota.Email_campaign[emailCampaignId].GetAsync(cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -1855,7 +1855,7 @@ public sealed class MarketingClient
             accessToken,
             () => _kiota.Email_campaign[emailCampaignId].PutAsync(body, cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -1872,7 +1872,7 @@ public sealed class MarketingClient
             accessToken,
             () => _kiota.Email_campaign[emailCampaignId].DeleteAsync(cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -1900,7 +1900,7 @@ public sealed class MarketingClient
             {
                 cfg.QueryParameters.Offset = offset;
             }
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -1920,7 +1920,7 @@ public sealed class MarketingClient
             accessToken,
             () => _kiota.Email_campaign[emailCampaignId].Email_preview.GetAsync(cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -1942,7 +1942,7 @@ public sealed class MarketingClient
         {
             cfg.QueryParameters.EndDate = endDate;
             cfg.QueryParameters.StartDate = startDate;
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -1962,7 +1962,7 @@ public sealed class MarketingClient
             accessToken,
             () => _kiota.Ad_campaign[campaignId].Upsert_video_ads_preferences.PutAsync(body, cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -1983,7 +1983,7 @@ public sealed class MarketingClient
             accessToken,
             () => _kiota.Ad_campaign[campaignId].Bulk_upsert_video_ads_preferences.PutAsync(body, cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -2005,7 +2005,7 @@ public sealed class MarketingClient
             {
                 cfg.Headers.TryAdd("Accept-Language", acceptLanguage);
             }
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -2028,6 +2028,6 @@ public sealed class MarketingClient
             {
                 cfg.Headers.TryAdd("Accept-Language", acceptLanguage);
             }
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 }

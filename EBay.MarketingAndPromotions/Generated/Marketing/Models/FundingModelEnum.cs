@@ -17,7 +17,7 @@ using System.Runtime.Serialization;
 using System;
 namespace EBay.MarketingAndPromotions.Generated.Marketing.Models
 {
-    /// <summary>This enumerated type defines the funding models that specify how the Promoted Listing fee is calculated.&lt;br /&gt;&lt;br /&gt;The seller is assessed a Promoted Listing fee only if an item sells via a &lt;i&gt;Promoted Listing action&lt;/i&gt;. For more information, see &lt;a href=&quot;/api-docs/sell/static/marketing/pl-overview.html#funding-model&quot; target=&quot;_blank&quot;&gt;Funding Models&lt;/a&gt;. | - **COST_PER_SALE**: This enum value indicates that the Promoted Listing fee is calculated by multiplying the &lt;b&gt;bidPercentage&lt;/b&gt; by the final sales price of a transaction. - **COST_PER_CLICK**: This enum value indicates that the Promoted Listing fee is calculated on a Cost Per Click (CPC) basis.</summary>
+    /// <summary>Indicates the model that eBay uses to calculate the Promoted Listings fee. &lt;p&gt;For a description of the funding model types, refer to &lt;b&gt;FundingModelTypeEnum&lt;/b&gt;.</summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public enum FundingModelEnum
     {
