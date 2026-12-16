@@ -17,7 +17,7 @@ using System.Runtime.Serialization;
 using System;
 namespace EBay.MarketingAndPromotions.Generated.Marketing.Models
 {
-    /// <summary>The current status of the discount. When creating a new discount, you must set this value to either &lt;code&gt;DRAFT&lt;/code&gt; or &lt;code&gt;SCHEDULED&lt;/code&gt;.</summary>
+    /// <summary>The current status of the discount. When creating a new discount, you must set this value to either &lt;code&gt;DRAFT&lt;/code&gt; or &lt;code&gt;SCHEDULED&lt;/code&gt;.  &lt;br&gt;&lt;br&gt;Note that you must set this value to &lt;code&gt;SCHEDULED&lt;/code&gt; when you update a &lt;b&gt;RUNNING&lt;/b&gt; discount.</summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public enum PromotionStatusEnum
     {

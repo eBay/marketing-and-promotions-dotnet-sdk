@@ -17,7 +17,7 @@ using System.Runtime.Serialization;
 using System;
 namespace EBay.MarketingAndPromotions.Generated.Marketing.Models
 {
-    /// <summary>A field that defines the status of the negative keyword.</summary>
+    /// <summary>A field that defines the status of the negative keyword.&lt;br&gt;&lt;br&gt;See &lt;a href=&quot;/develop/api/sell/marketing_api#sell-marketing_api-negative_keyword-getnegativekeyword.negativekeywordstatusenum&quot;&gt;NegativeKeywordStatusEnum&lt;/a&gt; for supported values.</summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public enum NegativeKeywordStatusEnum
     {

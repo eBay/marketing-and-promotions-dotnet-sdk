@@ -17,7 +17,7 @@ using System.Runtime.Serialization;
 using System;
 namespace EBay.MarketingAndPromotions.Generated.Marketing.Models
 {
-    /// <summary>Applicable for only &lt;b&gt;ORDER_DISCOUNT&lt;/b&gt; discount, this field indicates the precedence of the discount, which is used to determine the position of a discount on the seller&apos;s &lt;b&gt;All Offers&lt;/b&gt; page. If an item is associated with multiple discounts, the discount with the higher priority takes precedence.</summary>
+    /// <summary>This field is ignored in markdown discounts.</summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public enum PromotionPriorityEnum
     {
