@@ -7,7 +7,13 @@ Run Promoted Listings campaigns, promotions and email campaigns, and get listing
 
 ## Installation
 
-The package `EBay.MarketingAndPromotions` is not on nuget.org yet. Reference the project, or build the package and add it to a local feed:
+Install from [NuGet](https://www.nuget.org/packages/EBay.MarketingAndPromotions):
+
+```bash
+dotnet add package EBay.MarketingAndPromotions
+```
+
+Or build from source:
 
 ```bash
 dotnet pack EBay.MarketingAndPromotions -c Release -o artifacts/packages
